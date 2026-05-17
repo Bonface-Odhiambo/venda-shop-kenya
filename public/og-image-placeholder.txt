@@ -1,0 +1,23 @@
+Create an Open Graph image (og-image.png) with these specifications:
+
+Size: 1200 x 630 pixels
+Format: PNG or JPG
+Content:
+- Venda Shop Kenya logo
+- Text: "Wholesale Products with Unbeatable Discounts"
+- Background: Use brand colors (primary green #00D084)
+- Include: "Fast Delivery Across Kenya"
+
+Tools to create:
+- Canva: https://www.canva.com (free templates available)
+- Figma: https://www.figma.com
+- Photoshop/GIMP
+
+Save as: /public/og-image.png
+
+This image will appear when your website is shared on:
+- Facebook
+- Twitter
+- LinkedIn
+- WhatsApp
+- Other social media platforms

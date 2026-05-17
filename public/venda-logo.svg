@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Green V icon with gradient -->
+  <path d="M140 120L256 380L372 120L320 120L256 260L192 120L140 120Z" fill="url(#vGradient)" stroke="none"/>
+  
+  <defs>
+    <linearGradient id="vGradient" x1="140" y1="120" x2="372" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#76FF03"/>
+      <stop offset="50%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#00C853"/>
+    </linearGradient>
+  </defs>
+</svg>

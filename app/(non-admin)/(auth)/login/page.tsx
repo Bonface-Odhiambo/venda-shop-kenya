@@ -406,7 +406,7 @@ export default function SignInForm() {
                     Didn't receive verification email?
                   </p>
                   <Link
-                    href="/resend-verification"
+                    href="/api/auth/send-verification"
                     className="text-sm font-medium text-primary hover:underline"
                   >
                     Resend Verification Email
